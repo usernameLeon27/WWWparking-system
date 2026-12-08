@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101a2a">
-  <title>Campus Parking Live</title>
+  <title>Live Parking</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
@@ -18,25 +18,42 @@
     .layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(300px,.9fr);gap:17px}.card{padding:19px}.card-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:15px}.card-head h3{font:600 17px "Space Grotesk",sans-serif;margin:0}.card-head p{color:var(--muted);font-size:12px;margin:4px 0 0}.badge{border:1px solid var(--line);background:#18263a;color:#c2cee0;padding:6px 9px;border-radius:8px;font-size:11px;white-space:nowrap}
     .video-wrap{position:relative;background:#070c14;border:1px solid #28384d;border-radius:12px;overflow:hidden;aspect-ratio:16/9;display:grid;place-items:center}.video-wrap img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.empty{z-index:1;text-align:center;color:var(--muted);padding:25px}.empty-icon{font-size:35px;margin-bottom:7px}.empty strong{display:block;color:#dce5f1;font-size:14px;margin-bottom:5px}.line-label{position:absolute;left:calc(50% + 8px);top:12px;z-index:2;background:#101a2dcc;border:1px solid #8eb9ff77;color:#b9d7ff;border-radius:7px;padding:4px 7px;font-size:10px;letter-spacing:.05em;text-transform:uppercase}.video-overlay{position:absolute;inset:0;z-index:2;pointer-events:none}.camera-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-top:13px}.button-row{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);background:#1b2a3e;color:var(--text);border-radius:9px;padding:10px 13px;font:600 12px "DM Sans",sans-serif;cursor:pointer;transition:.15s}.btn:hover{filter:brightness(1.16)}.btn.primary{background:var(--mint);border-color:var(--mint);color:#062219}.btn:disabled{opacity:.55;cursor:wait}.camera-hint{color:var(--muted);font-size:11px}
     .settings{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:14px 0}.field label{display:block;color:var(--muted);font-size:11px;margin-bottom:6px}.field input,.field select{width:100%;height:38px;background:#0c1522;border:1px solid var(--line);border-radius:8px;padding:0 10px;color:var(--text);font:500 12px "DM Sans",sans-serif;outline:none}.field input:focus,.field select:focus{border-color:#6c9de0}.hintbox{padding:11px 12px;border-radius:9px;background:#0d1928;border:1px solid #24344a;color:var(--muted);font-size:11px;line-height:1.5}.hintbox b{color:#dce7f6}.manual{display:flex;gap:8px;margin-top:12px}.manual button{flex:1}.activity{display:flex;flex-direction:column;gap:8px;max-height:185px;overflow:auto}.event{display:flex;align-items:center;justify-content:space-between;background:#0e1927;border:1px solid #223149;border-radius:9px;padding:10px 11px;font-size:12px}.event-left{display:flex;align-items:center;gap:8px}.event-icon{width:25px;height:25px;border-radius:8px;display:grid;place-items:center;background:#15382f;color:var(--mint)}.event-icon.out{background:#182e47;color:var(--blue)}.event-time{font-size:10px;color:var(--muted)}.empty-events{padding:24px;text-align:center;color:var(--muted);font-size:12px}.footer{margin-top:16px;color:#728199;font-size:11px;line-height:1.5}.toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%,20px);background:#263750;border:1px solid #415674;color:#fff;padding:10px 14px;border-radius:9px;font-size:12px;opacity:0;transition:.2s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
-    @media(max-width:800px){header,main{padding-left:18px;padding-right:18px}.layout{grid-template-columns:1fr}.metrics{gap:9px}.metric{padding:15px}.intro{align-items:start;flex-direction:column}.updated{white-space:normal}}@media(max-width:520px){.metrics{grid-template-columns:1fr 1fr}.metric:last-child{grid-column:1/-1}.metric-num{font-size:28px}.top-status{font-size:11px}.brand h1{font-size:18px}.card{padding:15px}}
+    .site-card{margin-top:17px}.site-summary{display:flex;align-items:center;gap:10px}.site-summary strong{font:600 19px "Space Grotesk",sans-serif}.site-summary span{color:var(--muted);font-size:12px}.map-toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:15px 0 10px}.map-toolbar .btn.active{border-color:var(--mint);background:#173b35;color:var(--mint)}.map-hint{margin-left:auto;color:var(--muted);font-size:11px}.map-shell{max-height:560px;overflow:auto;border:1px solid #28384d;border-radius:12px;background-color:#0b1521;background-image:linear-gradient(#172638 1px,transparent 1px),linear-gradient(90deg,#172638 1px,transparent 1px);background-size:24px 24px;touch-action:none}.site-map{display:block;width:100%;height:auto;cursor:grab}.site-map[data-tool="space"],.site-map[data-tool="drive"],.site-map[data-tool="line"]{cursor:crosshair}.site-map .drive-area{fill:#26364b;fill-opacity:.75;stroke:#50617a;stroke-width:2;stroke-dasharray:10 7}.site-map .drive-label{fill:#a7b5c8;font-size:13px;font-weight:700;letter-spacing:3px;text-anchor:middle;pointer-events:none}.site-map .map-space{fill:#12352c;stroke:#58b88f;stroke-width:2}.site-map .map-space.occupied{fill:#304158;stroke:#aab8ca}.site-map .map-space.selected,.site-map .drive-area.selected,.site-map .map-line.selected{stroke:#ffc66e;stroke-width:4}.site-map .space-name{fill:#b9c9dc;font-size:12px;text-anchor:middle;pointer-events:none}.site-map .map-car-body{fill:#58e0b1;stroke:#092a20;stroke-width:2}.site-map .map-car-window{fill:#10291f;pointer-events:none}.site-map .map-car-wheel{fill:#0a1018}.site-map .map-line{stroke:#ffc66e;stroke-width:4;stroke-linecap:round}.site-map .map-line.selected{stroke:#fff1cd}.site-map .map-preview{fill:#58e0b1;fill-opacity:.18;stroke:#58e0b1;stroke-width:3;stroke-dasharray:8 6;pointer-events:none}.site-map .map-preview.line{fill:none}.site-map .entry-mark{fill:#7ab6ff;font-size:15px;font-weight:700;letter-spacing:2px;text-anchor:middle}.site-map .arrival-pulse{animation:arrivalPulse 1s ease-out 2}@keyframes arrivalPulse{50%{filter:drop-shadow(0 0 12px #58e0b1);stroke:#58e0b1;stroke-width:5}}.site-legend{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:12px;color:var(--muted);font-size:11px}.legend-item{display:flex;align-items:center;gap:6px}.legend-swatch{width:11px;height:11px;border:1px solid #58b88f;border-radius:3px;background:#12352c}.legend-swatch.taken{background:#304158;border-color:#aab8ca}.site-note{margin-top:12px;padding:10px 12px;border:1px solid #24344a;border-radius:9px;background:#0d1928;color:var(--muted);font-size:11px;line-height:1.5}.site-note strong{color:#dce7f6}.site-live{display:inline-flex;align-items:center;gap:7px}
+    @media(max-width:800px){header,main{padding-left:18px;padding-right:18px}.layout{grid-template-columns:1fr}.metrics{gap:9px}.metric{padding:15px}.intro{align-items:start;flex-direction:column}.updated{white-space:normal}.map-hint{width:100%;margin-left:0}}@media(max-width:520px){.metrics{grid-template-columns:1fr 1fr}.metric:last-child{grid-column:1/-1}.metric-num{font-size:28px}.top-status{font-size:11px}.brand h1{font-size:18px}.card{padding:15px}.site-card .card-head{align-items:flex-start;flex-direction:column}.site-summary{flex-wrap:wrap}}
+    .site-map .map-line.center-line{stroke:#dbe5f1;stroke-width:2;stroke-dasharray:14 10}.site-map .arrival-route{fill:none;stroke:#58e0b1;stroke-width:5;stroke-dasharray:10 8;stroke-linecap:round;filter:drop-shadow(0 0 5px #58e0b188);animation:routeFlow .6s linear infinite;pointer-events:none}@keyframes routeFlow{to{stroke-dashoffset:-18}}
+    .site-map .entry-mark{text-anchor:start}
+    .line-label{display:none}.video-overlay{overflow:visible;touch-action:none}.video-overlay.editable{pointer-events:all}.count-line{stroke:#ffc66e;stroke-width:5;stroke-linecap:round;vector-effect:non-scaling-stroke}.count-line.selected{stroke:#fff1cd;stroke-width:7}.count-line-hit{stroke:transparent;stroke-width:30;pointer-events:stroke;cursor:grab;vector-effect:non-scaling-stroke}.count-line-endpoint{fill:#fff1cd;stroke:#172438;stroke-width:4;vector-effect:non-scaling-stroke;cursor:crosshair}.count-line-label{fill:#101a2a;stroke:#ffc66e;stroke-width:2;paint-order:stroke;stroke-linejoin:round;font-size:28px;font-weight:700;text-anchor:middle;dominant-baseline:middle;pointer-events:none}.count-line-preview{stroke:#58e0b1;stroke-width:5;stroke-dasharray:12 8;vector-effect:non-scaling-stroke;pointer-events:none}.count-line-panel{margin-top:12px}.count-line-list{display:flex;flex-direction:column;gap:7px;margin-top:9px}.count-line-row{display:flex;align-items:center;gap:7px;padding:7px;background:#0e1927;border:1px solid #223149;border-radius:9px}.count-line-row.selected{border-color:#ffc66e}.count-line-name{flex:1;min-width:0;text-align:left}.count-line-row .btn{padding:7px 9px}
+    .site-map .map-car-group{cursor:grab}.site-map .map-car-group.selected{filter:drop-shadow(0 0 7px #ffc66e)}.site-map .map-car-body.recent{filter:drop-shadow(0 0 8px #58e0b1)}
+    #addCountLine.active{border-color:var(--mint);background:#173b35;color:var(--mint)}
+    .overhead-card{margin-top:17px}.stall-overlay{overflow:visible;touch-action:none}.stall-overlay.editable{pointer-events:all}.stall-region{fill:#58e0b133;stroke:#58e0b1;stroke-width:3;vector-effect:non-scaling-stroke;cursor:grab}.stall-region.occupied{fill:#ff777766;stroke:#ff7777}.stall-region.free{fill:#58e0b133;stroke:#58e0b1}.stall-region.selected{stroke:#ffc66e;stroke-width:5}.stall-region-label{fill:#f1f5fa;stroke:#101a2a;stroke-width:3;paint-order:stroke;stroke-linejoin:round;font-size:26px;font-weight:700;text-anchor:middle;dominant-baseline:middle;pointer-events:none}.stall-vertex{fill:#fff1cd;stroke:#172438;stroke-width:3;vector-effect:non-scaling-stroke;cursor:crosshair}.stall-preview{fill:#58e0b133;stroke:#58e0b1;stroke-width:3;stroke-dasharray:10 7;vector-effect:non-scaling-stroke;pointer-events:none}.stall-controls{display:flex;align-items:end;gap:8px;flex-wrap:wrap;margin-top:12px}.stall-controls .field{width:90px}.stall-list{display:flex;flex-direction:column;gap:7px;margin-top:10px}.stall-row{display:flex;align-items:center;gap:8px;padding:8px;background:#0e1927;border:1px solid #223149;border-radius:9px;font-size:12px}.stall-row strong{flex:1}.stall-row select{max-width:155px;height:34px;background:#0c1522;border:1px solid var(--line);border-radius:8px;padding:0 8px;color:var(--text);font:500 11px "DM Sans",sans-serif}.stall-status{color:var(--muted);font-size:11px}
+    .parking-card{margin-top:17px}.parking-summary{display:flex;gap:12px;flex-wrap:wrap;margin-top:13px}.parking-summary div{display:flex;align-items:baseline;gap:7px;padding:8px 11px;background:#0e1927;border:1px solid #223149;border-radius:9px;color:var(--muted);font-size:11px}.parking-summary strong{font:600 19px "Space Grotesk",sans-serif;color:var(--text)}.parking-summary .free strong{color:var(--mint)}.parking-summary .occupied strong{color:var(--red)}.parking-summary .partial strong{color:var(--amber)}
+    .map-toolbar .btn.snap-off{border-color:#718096;color:#aab8ca}
+  </style>
+  <style>
+    .camera-snapshot{opacity:.74;pointer-events:none}
+    .review-dialog{width:min(1000px,94vw);max-height:92vh;overflow:auto;background:#101a29;color:var(--text);border:1px solid var(--line);border-radius:17px;padding:19px}.review-dialog::backdrop{background:#000b}.review-shell{border:1px solid #28384d;border-radius:12px;overflow:hidden;background:#0b1521}.review-svg{display:block;width:100%;height:auto;max-height:70vh;touch-action:none;cursor:crosshair}.review-spot{fill:#58e0b133;stroke:#58e0b1;stroke-width:3;vector-effect:non-scaling-stroke;cursor:move}.review-spot.occupied{fill:#ff777744;stroke:#ff7777}.review-spot.partial{fill:#ffc66e44;stroke:#ffc66e}.review-spot.selected{stroke:#fff;stroke-width:4;stroke-dasharray:8 5}.review-spot.draft{fill:#ffffff22;stroke:#fff;stroke-dasharray:8 5;pointer-events:none}
+    .site-map .map-space.free{fill:#58e0b166;stroke:#58e0b1}
+    .site-map .map-space.occupied{fill:#ff777777;stroke:#ff7777}
+    .site-map .map-space.partial{fill:#ffc66e77;stroke:#ffc66e}
+    .site-map .map-space.selected{stroke:#ffc66e;stroke-width:4}
   </style>
 </head>
 <body>
   <header>
-    <div class="brand"><div class="brand-icon">▦</div><div><div class="eyebrow">Campus mobility</div><h1>Parking Live</h1></div></div>
+    <div class="brand"><div class="brand-icon">▦</div><div><div class="eyebrow"></div><h1>Parking Live</h1></div></div>
     <div class="top-status"><span id="liveDot" class="dot"></span><span id="topState">Camera offline</span></div>
   </header>
   <main>
-    <section class="intro"><div><h2>Find a space before you arrive.</h2><p>Live parking availability for the campus community.</p></div><div class="updated">Last count update: <span id="lastUpdated">—</span></div></section>
+    <section class="intro"><div><h2>Find a space before you arrive.</h2><p>Live parking availability for a parking lot.</p></div><div class="updated">Last count update: <span id="lastUpdated">—</span></div></section>
     <section class="metrics" aria-label="Parking status">
-      <article class="metric"><div class="metric-label">🅿️ &nbsp;Spaces available</div><div class="metric-num"><span id="available">36</span> <small>spaces</small></div><div class="metric-note" id="availableNote">Ready for arriving students</div><div class="progress"><span id="progressBar" style="width:70%"></span></div></article>
-      <article class="metric"><div class="metric-label">🚙 &nbsp;Vehicles in lot</div><div class="metric-num"><span id="occupied">84</span> <small>/ <span id="capacityLabel">120</span></small></div><div class="metric-note">Updated from camera crossings</div><div id="lotStatus" class="status-pill"><span>●</span><span>Spaces available</span></div></article>
-      <article class="metric"><div class="metric-label">📷 &nbsp;Camera status</div><div class="metric-num" style="font-size:24px;margin-top:16px" id="modelStatus">Not started</div><div class="metric-note" id="modelNote">Detection runs on this computer</div><div class="metric-note" style="margin-top:12px">Uploaded videos stay on this computer.</div></article>
+      <article class="metric"><div class="metric-label">&nbsp;Spaces available</div><div class="metric-num"><span id="available">36</span> <small>spaces</small></div><div class="metric-note" id="availableNote">Ready for arriving students</div><div class="progress"><span id="progressBar" style="width:70%"></span></div></article>
+      <article class="metric"><div class="metric-label">&nbsp;Vehicles in lot</div><div class="metric-num"><span id="occupied">84</span> <small>/ <span id="capacityLabel">120</span></small></div><div class="metric-note">Updated from camera crossings</div><div id="lotStatus" class="status-pill"><span>●</span><span>Spaces available</span></div></article>
+      <article class="metric"><div class="metric-label">&nbsp;Camera status</div><div class="metric-num" style="font-size:24px;margin-top:16px" id="modelStatus">Not started</div><div class="metric-note" id="modelNote">Detection runs on this computer</div><div class="metric-note" style="margin-top:12px">Uploaded videos stay on this computer.</div></article>
     </section>
     <section class="layout">
       <article class="card">
-        <div class="card-head"><div><h3>Vehicle counting camera</h3><p>Crossing the blue line updates the lot count.</p></div><span id="cameraBadge" class="badge">CAMERA OFF</span></div>
-        <div class="video-wrap" id="videoWrap"><img id="processedFrame" alt="Locally processed camera or video feed"><div class="line-label">Count line</div><div class="empty" id="emptyState"><div class="empty-icon">◉</div><strong>Processed feed will appear here</strong><span>Start a local camera or upload a demo video.</span></div></div>
+        <div class="card-head"><div><h3>Vehicle counting camera</h3><p>Crossing a configured line counts an entry or exit.</p></div><span id="cameraBadge" class="badge">CAMERA OFF</span></div>
+        <div class="video-wrap" id="videoWrap"><img id="processedFrame" alt="Locally processed camera or video feed"><svg id="countLineOverlay" class="video-overlay" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-label="Editable vehicle count lines"></svg><div class="empty" id="emptyState"><div class="empty-icon">◉</div><strong>Processed feed will appear here</strong><span>Start a local camera or upload a demo video.</span></div></div>
         <div class="camera-tools">
           <div class="button-row">
             <select class="btn" id="cameraSelect" aria-label="Camera input" style="max-width:230px"><option value="">Default / phone rear camera</option></select>
@@ -49,22 +66,88 @@
           </div>
           <span class="camera-hint">Connect a phone as a webcam, then refresh the local camera list.</span>
         </div>
+        <div class="count-line-panel">
+          <div class="button-row"><button class="btn" id="addCountLine" type="button">＋ Add count line</button><span class="camera-hint" id="countLineHint">Drag a line or its endpoints to position it.</span></div>
+          <div class="count-line-list" id="countLineList" aria-label="Count line settings"></div>
+          <div class="hintbox" style="margin-top:9px"><b>Line direction</b><br>Crossing toward the marked IN side adds a vehicle; crossing back across that line removes one. Each line can be positioned and reversed independently.</div>
+        </div>
         <div class="footer">The Python server performs all detection locally. Only cameras available to this computer can be selected; a phone must be connected as a webcam. Uploaded video is sent to the local server on this computer and is not sent to a cloud service.</div>
       </article>
       <aside class="card">
-        <div class="card-head"><div><h3>Lot setup</h3><p>Adjust these values for the campus lot.</p></div><span class="badge">SETTINGS</span></div>
+        <div class="card-head"><div><h3>Lot setup</h3><p>Adjust these values for the lot.</p></div><span class="badge">SETTINGS</span></div>
         <div class="settings">
-          <div class="field"><label for="capacity">Lot capacity</label><input id="capacity" type="number" min="1" max="5000" value="120"></div>
+          <div class="field"><label for="capacity">Lot capacity</label><input id="capacity" type="number" min="1" max="5000" value="50"></div>
           <div class="field"><label for="initial">Cars currently parked</label><input id="initial" type="number" min="0" max="5000" value="84"></div>
-          <div class="field"><label for="entryDirection">Entering vehicles move</label><select id="entryDirection"><option value="ltr">Left → right</option><option value="rtl">Right → left</option></select></div>
-          <div class="field"><label for="exitDirection">Exiting vehicles move</label><select id="exitDirection"><option value="rtl">Right → left</option><option value="ltr">Left → right</option></select></div>
           <div class="field"><label for="threshold">Nearly full warning</label><select id="threshold"><option value="90">At 90% capacity</option><option value="95">At 95% capacity</option><option value="80">At 80% capacity</option></select></div>
         </div>
-        <div class="hintbox"><b>How counting works</b><br>The local detector tracks moving vehicles across the vertical line. Parked vehicles are ignored; a confirmed crossing adds or removes one vehicle. Set the entering and exiting directions to match the camera view. They should point in opposite directions.</div>
-        <div class="manual"><button class="btn" id="manualIn">＋ Demo entry</button><button class="btn" id="manualOut">− Demo exit</button></div>
+        <div class="hintbox"><b>How counting works</b><br>The detector tracks moving vehicles across each line. A confirmed crossing toward its marked IN side adds one vehicle; crossing back removes one. Place lines where vehicles clearly pass through the camera view.</div>
+        <div class="manual"><button class="btn" id="manualIn">＋ Demo detect car</button><button class="btn" id="manualOut">− Demo exit</button></div>
         <div class="card-head" style="margin:21px 0 10px"><div><h3 style="font-size:15px">Recent activity</h3></div><button class="btn" id="clearLog" style="padding:6px 9px">Clear</button></div>
         <div class="activity" id="activity"><div class="empty-events">Vehicle crossings will appear here.</div></div>
       </aside>
+    </section>
+    <section class="card parking-card" aria-label="Parking-space occupancy detection">
+      <div class="card-head"><div><h3>Parking-space occupancy camera</h3><p>Use a fixed camera with a clear view of parking spaces. Detected spaces are classified as free, occupied, or partial.</p></div><span class="badge" id="parkingCameraBadge">MODEL NOT TRAINED</span></div>
+      <div class="video-wrap" id="parkingWrap"><img id="parkingFrame" alt="Locally processed parking-space occupancy camera"><div class="empty" id="parkingEmpty"><div class="empty-icon">▦</div><strong>Parking camera feed will appear here</strong><span id="parkingCameraHint">Prepare the Kaggle annotations and train the parking-space model to enable detection.</span></div></div>
+      <div class="camera-tools">
+        <div class="button-row">
+          <select class="btn" id="parkingCameraSelect" aria-label="Parking-space camera input" style="max-width:230px"><option value="1">Camera 1</option></select>
+          <button class="btn" id="refreshParkingCameras" type="button">Refresh cameras</button>
+          <button class="btn primary" id="startParkingBtn" type="button">Start parking detection</button>
+        </div>
+        <div class="button-row">
+          <button class="btn" id="uploadParkingBtn" type="button" disabled>Upload screenshot…</button>
+          <input id="parkingUploadInput" type="file" accept="image/*" hidden>
+          <button class="btn primary" id="captureParkingLayoutBtn" type="button" disabled>Screenshot → fill layout</button>
+          <button class="btn" id="reviewParkingBtn" type="button" disabled>Edit detections first…</button>
+          <button class="btn" id="updateParkingOccupancyBtn" type="button" disabled>Update occupancy now</button>
+        </div>
+      </div>
+      <div class="parking-summary" aria-label="Detected parking-space counts">
+        <div><strong id="parkingDetected">0</strong><span>detected</span></div>
+        <div class="free"><strong id="parkingFree">0</strong><span>free</span></div>
+        <div class="occupied"><strong id="parkingOccupied">0</strong><span>occupied</span></div>
+        <div class="partial"><strong id="parkingPartial">0</strong><span>partial</span></div>
+      </div>
+      <div class="site-note"><strong>Training:</strong> Download and extract the Kaggle dataset, then run <code>prepare_parking_dataset.py</code> and <code>train_parking_detector.py</code>. This detector runs independently of the entry/exit camera.</div>
+    </section>
+    <dialog id="reviewDialog" class="review-dialog" aria-label="Edit parking-space detections">
+      <div class="card-head"><div><h3>Edit detections before capture</h3><p>Drag on empty space to add a spot, drag a box to move it, click a box to select it. Fix its status or delete false detections, then apply.</p></div><span class="badge" id="reviewCount">0 spaces</span></div>
+      <div class="review-shell"><svg id="reviewSvg" class="review-svg" role="img" aria-label="Camera frame with editable parking spaces"></svg></div>
+      <div class="button-row" style="margin-top:12px">
+        <button class="btn" id="reviewFree" type="button" disabled>Mark free</button>
+        <button class="btn" id="reviewOccupied" type="button" disabled>Mark occupied</button>
+        <button class="btn" id="reviewDelete" type="button" disabled>Delete spot</button>
+        <span style="flex:1"></span>
+        <button class="btn" id="reviewCancel" type="button">Cancel</button>
+        <button class="btn primary" id="reviewApply" type="button">Apply to layout</button>
+      </div>
+    </dialog>
+    <section class="card site-card" aria-label="Editable top-down parking map">
+      <div class="card-head">
+        <div><h3>Parking lot · layout editor</h3><p>Capture detected spaces from the parking camera, then edit their positions or add drive areas and lines.</p></div>
+        <span class="badge site-live"><span id="siteLiveDot" class="dot"></span><span id="siteCameraStatus">Waiting for Camera 01</span></span>
+      </div>
+      <div class="card-head" style="margin:0 0 14px">
+        <div class="site-summary">
+          <span><strong id="siteAvailable">36</strong><span id="siteAvailabilityLabel"> spaces left</span></span>
+          <span>·</span>
+          <span><strong id="siteOccupied">84</strong> / <span id="siteCapacity">120</span> occupied</span>
+          <span id="sitePartialGroup" hidden>· <strong id="sitePartial">0</strong> partial</span>
+        </div>
+      </div>
+      <div class="map-toolbar" role="toolbar" aria-label="Parking map editing tools">
+        <button class="btn active" id="toolSelect" type="button">Select / move</button>
+        <button class="btn" id="toolSpace" type="button">＋ Parking space</button>
+        <button class="btn" id="toolDrive" type="button">＋ Drive area</button>
+        <button class="btn" id="toolLine" type="button">＋ Line</button>
+        <button class="btn" id="snapToggle" type="button" aria-pressed="true">Snap: on</button>
+        <button class="btn" id="deleteMapItem" type="button" disabled>Delete selected</button>
+        <span class="map-hint" id="mapHint">Drag spaces or areas to edit. Choose a tool to draw on the plan.</span>
+      </div>
+      <div class="map-shell"><svg class="site-map" id="siteMap" viewBox="0 0 1000 1000" role="img" aria-label="Editable top-down parking layout"></svg></div>
+      <div class="site-legend"><span>Green: free</span><span>Red: occupied</span><span>Amber: partial</span><span>Dashed white: aisle divider</span><span>Dashed blue-gray: drive area</span></div>
+      <div class="site-note"><strong>Camera map:</strong> Capture a screenshot to lay out one stall per detected space. While detection is running, stall colors and Cars currently parked follow the parking camera; the entry/exit dashboard keeps counting crossings between updates.</div>
     </section>
   </main>
   <div class="toast" id="toast"></div>
