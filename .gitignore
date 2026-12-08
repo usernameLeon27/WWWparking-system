@@ -1,7 +1,7 @@
 .venv/
 __pycache__/
 *.py[cod]
-*.pt
+
 parking_yolo/
 parking_training/
 uploads/
