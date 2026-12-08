@@ -6,5 +6,3 @@ parking_yolo/
 parking_training/
 uploads/
 .DS_Store
-preparing_parking_dataset.py
-prepare_parking_dataset.py
